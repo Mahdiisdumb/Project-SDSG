@@ -1,4 +1,4 @@
-﻿(()=>{const beta=0;const SHEET_API="https://script.google.com/macros/s/AKfycbw-AuwYdN3u-MrQ7HnYGeIC7IKq_CA9BRr92OK92zxMAV5jzD6LcDhYeMPZ0N7kq1iAmA/exec";const PREMIUM_CDN="https://raw.githubusercontent.com/Mahdiisdumb/Project-SDSG/master/cdn/premjson.js";let bgm=null;let currentPremiumMedia=null;const qs=id=>document.getElementById(id);
+﻿(()=>{const beta=!0;const SHEET_API="https://script.google.com/macros/s/AKfycbw-AuwYdN3u-MrQ7HnYGeIC7IKq_CA9BRr92OK92zxMAV5jzD6LcDhYeMPZ0N7kq1iAmA/exec";const PREMIUM_CDN="https://raw.githubusercontent.com/Mahdiisdumb/Project-SDSG/master/cdn/premjson.js";let bgm=null;let currentPremiumMedia=null;const qs=id=>document.getElementById(id);
 
 async function loadPremiumData(){
 try{
