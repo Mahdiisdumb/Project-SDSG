@@ -1,3 +1,5 @@
+> **© 2026 Mahdi Studios (mahdiisdumb) — View Only / All Rights Reserved.**
+
 # Project‑SDSG  
 *(School Defying Software Games)*
 
